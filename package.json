@@ -1,0 +1,33 @@
+{
+  "name": "state-management-comparison",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo comparing React Context API vs Zustand state management",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "clean": "turbo run clean",
+    "dev:context": "turbo run dev --filter=context-app",
+    "dev:zustand": "turbo run dev --filter=zustand-app",
+    "dev:shared": "turbo run dev --filter=shared-components",
+    "build:context": "turbo run build --filter=context-app",
+    "build:zustand": "turbo run build --filter=zustand-app"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "turbo": "^1.10.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
